@@ -3,13 +3,266 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Marcel Turutea — Chi sono</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Marcel Turutea — Maker, Drone & JDM</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #060913;
+      --surface: rgba(17, 25, 46, 0.7);
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #00f0ff;
+      --accent-2: #ff2a85;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Sfondo animato con griglia e bagliori */
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 40px 40px;
+      mask-image: radial-gradient(circle at 50% 20%, black 40%, transparent 85%);
+      z-index: -2;
+    }
+
+    .glow-orb {
+      position: fixed;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      filter: blur(130px);
+      opacity: 0.18;
+      z-index: -1;
+      animation: floatOrb 12s infinite alternate ease-in-out;
+    }
+    .orb-1 { background: var(--accent); top: -150px; left: -100px; }
+    .orb-2 { background: var(--accent-2); bottom: -150px; right: -100px; animation-delay: -6s; }
+
+    @keyframes floatOrb {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(60px, 40px) scale(1.15); }
+    }
+
+    /* Navbar Glassmorphism */
+    nav {
+      position: sticky;
+      top: 1rem;
+      z-index: 100;
+      max-width: 1040px;
+      width: calc(100% - 2rem);
+      margin: 1rem auto;
+      padding: 0.9rem 1.5rem;
+      background: rgba(11, 17, 32, 0.75);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: var(--text);
+      text-decoration: none;
+      letter-spacing: -0.5px;
+    }
+    .brand span { color: var(--accent); }
+
+    .links { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+    .links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.25s;
+    }
+    .links a:hover, .links a.active { color: var(--accent); }
+
+    /* Contenitore principale */
+    main {
+      max-width: 1040px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 5rem;
+      flex: 1;
+    }
+
+    /* Badge stato live */
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(0, 240, 255, 0.08);
+      border: 1px solid rgba(0, 240, 255, 0.25);
+      color: var(--accent);
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      animation: fadeUp 0.6s ease-out;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      background: var(--accent);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--accent);
+      animation: pulse 1.8s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(1.3); }
+    }
+
+    /* Hero Title + Testo animato */
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      line-height: 1.1;
+      letter-spacing: -1.5px;
+      margin-bottom: 1rem;
+      animation: fadeUp 0.7s ease-out;
+    }
+    .gradient-text {
+      background: linear-gradient(90deg, var(--accent), #a855f7, var(--accent-2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .dynamic-line {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+      color: var(--text);
+      margin-bottom: 1.5rem;
+      min-height: 2.2rem;
+      animation: fadeUp 0.8s ease-out;
+    }
+    #typed-word {
+      color: var(--accent);
+      border-right: 2px solid var(--accent);
+      padding-right: 4px;
+      animation: blinkCursor 0.75s infinite;
+    }
+    @keyframes blinkCursor {
+      50% { border-color: transparent; }
+    }
+
+    .bio {
+      color: var(--muted);
+      font-size: 1.08rem;
+      max-width: 740px;
+      margin-bottom: 3rem;
+      animation: fadeUp 0.9s ease-out;
+    }
+
+    /* Bento Grid Card */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+      animation: fadeUp 1s ease-out;
+    }
+
+    .bento-card {
+      position: relative;
+      background: var(--surface);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 1.85rem;
+      text-decoration: none;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.3s, box-shadow 0.3s;
+    }
+
+    .bento-card:hover {
+      transform: translateY(-6px) scale(1.01);
+      border-color: rgba(0, 240, 255, 0.5);
+      box-shadow: 0 20px 40px -15px rgba(0, 240, 255, 0.18);
+    }
+
+    .card-icon {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      display: inline-block;
+    }
+
+    .bento-card h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.35rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .bento-card p {
+      color: var(--muted);
+      font-size: 0.93rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .card-footer span.arrow {
+      transition: transform 0.25s;
+    }
+    .bento-card:hover .card-footer span.arrow {
+      transform: translateX(6px);
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(22px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
 </head>
 <body>
 
+  <div class="bg-grid"></div>
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+
   <nav>
-    <a href="index.html" class="brand">Marcel Turutea</a>
+    <a href="index.html" class="brand">MARCEL<span>.</span></a>
     <div class="links">
       <a href="index.html" class="active">Chi sono</a>
       <a href="volontariato.html">Volontariato</a>
@@ -20,50 +273,104 @@
   </nav>
 
   <main>
-    <h1>Ciao, sono <span>Marcel</span>.</h1>
-    <p class="lead">
-      Sono un giovane dell'anno 2003. Attualmente lavoro come impiegato tecnico presso un'azineda in provincia di Padova, ma nel tempo libero mi dedico a molto altro come il volontariato, la stampa 3D, fare le riprese col drone e montare i video.
-      Da poco ho intrapreso una nuova passione che riguarda le macchine vintage e non: il mondo delle JDM. Sto conoscendo tantissime persone disponibili e amichevoli con cui scambiare due chiacchiere, chiedere consigli ma soprattutto combinare qualcosa di inaspettato!
+    <div class="status-pill">
+      <span class="dot"></span> Veneto · Classe 2003 · Open to connect
+    </div>
+
+    <h1>Ciao, sono <span class="gradient-text">Marcel Turutea</span>.</h1>
+
+    <div class="dynamic-line">
+      Nel mio mondo c'è spazio per: <span id="typed-word"></span>
+    </div>
+
+    <p class="bio">
+      Lavoro come impiegato tecnico in provincia di Padova, ma quando stacco inizia il bello: tra volontariato sul territorio, prototipazione e stampa 3D, riprese aeree con il drone e montaggio video. Da poco mi sono buttato anche nel mondo delle auto vintage e JDM — sempre pronto a conoscere gente nuova, scambiare consigli e combinare qualcosa di inaspettato.
     </p>
 
-    <div class="hub-grid">
-      <a href="volontariato.html" class="hub-card">
+    <div class="bento-grid">
+      <a href="volontariato.html" class="bento-card">
         <div>
+          <span class="card-icon">🤝</span>
           <h2>Volontariato</h2>
           <p>Le attività sul territorio, gli eventi a cui partecipo e il tempo dedicato agli altri.</p>
         </div>
-        <span class="arrow">Esplora scheda →</span>
+        <div class="card-footer">
+          <span>Esplora scheda</span>
+          <span class="arrow">→</span>
+        </div>
       </a>
 
-      <a href="stampa-3d.html" class="hub-card">
+      <a href="stampa-3d.html" class="bento-card">
         <div>
+          <span class="card-icon">🧊</span>
           <h2>Stampa 3D</h2>
           <p>Progettazione CAD, stampe multicolore, pezzi funzionali e i miei lavori su misura.</p>
         </div>
-        <span class="arrow">Esplora scheda →</span>
+        <div class="card-footer">
+          <span>Esplora scheda</span>
+          <span class="arrow">→</span>
+        </div>
       </a>
 
-      <a href="drone-video.html" class="hub-card">
+      <a href="drone-video.html" class="bento-card">
         <div>
+          <span class="card-icon">🚁</span>
           <h2>Drone &amp; Video</h2>
           <p>Riprese aeree in 4K, montaggi multi-camera e video dinamici.</p>
         </div>
-        <span class="arrow">Esplora scheda →</span>
+        <div class="card-footer">
+          <span>Esplora scheda</span>
+          <span class="arrow">→</span>
+        </div>
       </a>
 
-      <a href="contatti.html" class="hub-card">
+      <a href="contatti.html" class="bento-card">
         <div>
+          <span class="card-icon">⚡</span>
           <h2>Social &amp; Contatti</h2>
           <p>Tutti i miei profili Instagram, marketplace e i modi per scrivermi direttamente.</p>
         </div>
-        <span class="arrow">Esplora scheda →</span>
+        <div class="card-footer">
+          <span>Connettiamoci</span>
+          <span class="arrow">→</span>
+        </div>
       </a>
     </div>
   </main>
 
   <footer>
-    © 2026 Marcel · Creato da zero
+    © 2026 Marcel Turutea · Built from scratch
   </footer>
+
+  <!-- Script effetto macchina da scrivere -->
+  <script>
+    const words = [
+      "Stampa 3D & CAD 🧊",
+      "Riprese Drone 4K 🚁",
+      "Cultura JDM & Vintage 🏎️",
+      "Volontariato 🤝",
+      "Video Editing 🎬"
+    ];
+    let i = 0, j = 0, isDeleting = false;
+    const el = document.getElementById("typed-word");
+
+    function typeEffect() {
+      const current = words[i];
+      el.textContent = isDeleting ? current.substring(0, j--) : current.substring(0, j++);
+
+      if (!isDeleting && j === current.length + 1) {
+        isDeleting = true;
+        setTimeout(typeEffect, 1400);
+        return;
+      }
+      if (isDeleting && j === 0) {
+        isDeleting = false;
+        i = (i + 1) % words.length;
+      }
+      setTimeout(typeEffect, isDeleting ? 45 : 85);
+    }
+    typeEffect();
+  </script>
 
 </body>
 </html>
