@@ -208,4 +208,104 @@ h1 {
 }
 
 .bento-card h2, .bento-card h3 {
-  font-family: 'Space
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.bento-card p {
+  color: var(--muted);
+  font-size: 0.93rem;
+  margin-bottom: 1.25rem;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+.card-footer span.arrow { transition: transform 0.25s; }
+.bento-card:hover .card-footer span.arrow { transform: translateX(6px); }
+
+/* Immagini e video nelle schede interne */
+.media-box {
+  width: 100%;
+  height: 190px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #16223d, #0b1120);
+  border: 1px solid var(--border);
+  margin-bottom: 1.2rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.media-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.bento-card:hover .media-box img {
+  transform: scale(1.05);
+}
+
+/* Tag */
+.tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: auto; }
+.tag {
+  background: var(--accent-dim);
+  color: var(--accent);
+  border: 1px solid rgba(0, 240, 255, 0.2);
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 500;
+}
+
+/* Pulsanti */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--accent);
+  color: #060913;
+  padding: 0.75rem 1.4rem;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.92rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(0, 240, 255, 0.4);
+}
+
+/* Social Link Cards */
+.social-card {
+  flex-direction: row;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.4rem 1.6rem;
+}
+.social-card .card-icon { margin-bottom: 0; font-size: 2rem; }
+.social-card p { margin-bottom: 0; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+footer {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+  border-top: 1px solid var(--border);
+}
+footer a { color: var(--accent); text-decoration: none; }
