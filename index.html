@@ -3,142 +3,66 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Il Tuo Nome — Portfolio</title>
-  <style>
-    :root {
-      --bg: #0f172a;
-      --surface: #1e293b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-    header, section, footer {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 4rem 1.5rem;
-    }
-    nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 1.5rem;
-    }
-    nav a {
-      color: var(--muted);
-      text-decoration: none;
-      margin-left: 1.5rem;
-      font-size: 0.95rem;
-    }
-    nav a:hover { color: var(--accent); }
-    .hero h1 { font-size: 2.75rem; line-height: 1.2; margin-bottom: 1rem; }
-    .hero span { color: var(--accent); }
-    .hero p { color: var(--muted); font-size: 1.15rem; max-width: 600px; margin-bottom: 2rem; }
-    .btn {
-      display: inline-block;
-      background: var(--accent);
-      color: #0f172a;
-      padding: 0.75rem 1.5rem;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: 600;
-    }
-    h2 { font-size: 1.75rem; margin-bottom: 1.5rem; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.5rem;
-    }
-    .card {
-      background: var(--surface);
-      padding: 1.5rem;
-      border-radius: 12px;
-      border: 1px solid rgba(255,255,255,0.06);
-    }
-    .card h3 { margin-bottom: 0.5rem; font-size: 1.2rem; }
-    .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1rem; }
-    .tag {
-      display: inline-block;
-      background: rgba(56, 189, 248, 0.15);
-      color: var(--accent);
-      padding: 0.25rem 0.65rem;
-      border-radius: 999px;
-      font-size: 0.8rem;
-      margin: 0.25rem 0.25rem 0 0;
-    }
-    footer {
-      text-align: center;
-      color: var(--muted);
-      border-top: 1px solid rgba(255,255,255,0.08);
-      font-size: 0.9rem;
-    }
-    footer a { color: var(--accent); text-decoration: none; }
-  </style>
+  <title>Marcel Turutea — Chi sono</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <nav>
-    <strong>TuoNome</strong>
-    <div>
-      <a href="#chi-sono">Chi sono</a>
-      <a href="#progetti">Progetti</a>
-      <a href="#contatti">Contatti</a>
+    <a href="index.html" class="brand">Marcel Turutea</a>
+    <div class="links">
+      <a href="index.html" class="active">Chi sono</a>
+      <a href="volontariato.html">Volontariato</a>
+      <a href="stampa-3d.html">Stampa 3D</a>
+      <a href="drone-video.html">Drone &amp; Video</a>
+      <a href="contatti.html">Social &amp; Contatti</a>
     </div>
   </nav>
 
-  <header class="hero">
-    <h1>Ciao, sono <span>Il Tuo Nome</span>.<br>Progetto, costruisco e automatizzo.</h1>
-    <p>Una breve frase che riassume chi sei, cosa sai fare e il tipo di progetti su cui ti piace lavorare.</p>
-    <a href="#progetti" class="btn">Guarda i progetti</a>
-  </header>
-
-  <section id="chi-sono">
-    <h2>Chi sono</h2>
-    <p style="color: var(--muted); max-width: 720px;">
-      Scrivi qui una presentazione sintetica: il tuo background, come affronti i problemi tecnici o creativi e quali strumenti usi ogni giorno.
+  <main>
+    <h1>Ciao, sono <span>Marcel</span>.</h1>
+    <p class="lead">
+      Sono un giovane dell'anno 2003. Attualmente lavoro come impiegato tecnico presso un'azineda in provincia di Padova, ma nel tempo libero mi dedico a molto altro come il volontariato, la stampa 3D, fare le riprese col drone e montare i video.
+      Da poco ho intrapreso una nuova passione che riguarda le macchine vintage e non: il mondo delle JDM. Sto conoscendo tantissime persone disponibili e amichevoli con cui scambiare due chiacchiere, chiedere consigli ma soprattutto combinare qualcosa di inaspettato!
     </p>
-    <div style="margin-top: 1.5rem;">
-      <span class="tag">Competenza 1</span>
-      <span class="tag">Competenza 2</span>
-      <span class="tag">Competenza 3</span>
-      <span class="tag">Competenza 4</span>
-    </div>
-  </section>
 
-  <section id="progetti">
-    <h2>Progetti selezionati</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>Titolo Progetto 1</h3>
-        <p>Breve descrizione dell'obiettivo, della soluzione tecnica adottata e del risultato ottenuto.</p>
-        <span class="tag">Strumento A</span>
-        <span class="tag">Strumento B</span>
-      </div>
-      <div class="card">
-        <h3>Titolo Progetto 2</h3>
-        <p>Breve descrizione dell'obiettivo, della soluzione tecnica adottata e del risultato ottenuto.</p>
-        <span class="tag">Strumento C</span>
-        <span class="tag">Strumento D</span>
-      </div>
-      <div class="card">
-        <h3>Titolo Progetto 3</h3>
-        <p>Breve descrizione dell'obiettivo, della soluzione tecnica adottata e del risultato ottenuto.</p>
-        <span class="tag">Strumento E</span>
-      </div>
-    </div>
-  </section>
+    <div class="hub-grid">
+      <a href="volontariato.html" class="hub-card">
+        <div>
+          <h2>Volontariato</h2>
+          <p>Le attività sul territorio, gli eventi a cui partecipo e il tempo dedicato agli altri.</p>
+        </div>
+        <span class="arrow">Esplora scheda →</span>
+      </a>
 
-  <footer id="contatti">
-    <p style="margin-bottom: 0.75rem; color: var(--text); font-size: 1.1rem;">Vuoi collaborare o saperne di più?</p>
-    <p>Scrivimi a <a href="mailto:tua@email.it">tua@email.it</a> · <a href="#">LinkedIn</a> · <a href="#">GitHub</a></p>
+      <a href="stampa-3d.html" class="hub-card">
+        <div>
+          <h2>Stampa 3D</h2>
+          <p>Progettazione CAD, stampe multicolore, pezzi funzionali e i miei lavori su misura.</p>
+        </div>
+        <span class="arrow">Esplora scheda →</span>
+      </a>
+
+      <a href="drone-video.html" class="hub-card">
+        <div>
+          <h2>Drone &amp; Video</h2>
+          <p>Riprese aeree in 4K, montaggi multi-camera e video dinamici.</p>
+        </div>
+        <span class="arrow">Esplora scheda →</span>
+      </a>
+
+      <a href="contatti.html" class="hub-card">
+        <div>
+          <h2>Social &amp; Contatti</h2>
+          <p>Tutti i miei profili Instagram, marketplace e i modi per scrivermi direttamente.</p>
+        </div>
+        <span class="arrow">Esplora scheda →</span>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 Marcel · Creato da zero
   </footer>
 
 </body>
