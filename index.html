@@ -1,118 +1,145 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Creatività & Tecnologia</title>
-    <link rel="stylesheet" href="assets/css/style.css">
-    <style>
-        /* Aggiunta di un tocco di stile extra direttamente qui per non farti modificare il file CSS */
-        .profile-wrapper {
-            position: relative;
-            display: inline-block;
-        }
-        .profile-wrapper::before {
-            content: "";
-            position: absolute;
-            inset: -5px;
-            background: linear-gradient(45deg, var(--acc1), var(--acc2));
-            border-radius: 24px;
-            z-index: -1;
-            filter: blur(10px);
-            opacity: 0.7;
-        }
-        .hero-content {
-            display: flex;
-            align-items: center;
-            gap: 40px;
-            flex-wrap: wrap;
-            padding: 20px 0;
-        }
-        .hero-text h1 {
-            background: linear-gradient(90deg, #fff, var(--muted));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Il Tuo Nome — Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header, section, footer {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: var(--accent); }
+    .hero h1 { font-size: 2.75rem; line-height: 1.2; margin-bottom: 1rem; }
+    .hero span { color: var(--accent); }
+    .hero p { color: var(--muted); font-size: 1.15rem; max-width: 600px; margin-bottom: 2rem; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #0f172a;
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    h2 { font-size: 1.75rem; margin-bottom: 1.5rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--surface);
+      padding: 1.5rem;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    .card h3 { margin-bottom: 0.5rem; font-size: 1.2rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1rem; }
+    .tag {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      margin: 0.25rem 0.25rem 0 0;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      border-top: 1px solid rgba(255,255,255,0.08);
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
 </head>
 <body>
 
-    <nav class="nav">
-        <div class="container">
-            <div class="brand">
-                <span class="name">MARCEL<span class="accent">TURUTEA</span></span> <span class="tag">Digital Creator</span>
-            </div>
-            <div class="menu">
-                <a href="index.html">Home</a>
-                <a href="droni.html">Drone Service</a>
-                <a href="stampa3d.html">Stampa 3D</a>
-            </div>
-        </div>
-    </nav>
+  <nav>
+    <strong>TuoNome</strong>
+    <div>
+      <a href="#chi-sono">Chi sono</a>
+      <a href="#progetti">Progetti</a>
+      <a href="#contatti">Contatti</a>
+    </div>
+  </nav>
 
-    <main class="container">
-        
-        <section class="hero">
-            <div class="hero-content">
-                <div class="profile-wrapper">
-                    <img src="mia-foto.jpg" alt="Foto Profilo" style="width: 140px; height: 140px; border-radius: 20px; object-fit: cover; display: block;">
-                </div>
-                
-                <div class="hero-text" style="flex: 1; min-width: 300px;">
-                    <span class="badge" style="margin-bottom: 12px;">Disponibile per collaborazioni</span>
-                    <h1>Trasformo idee in <span class="accent">realtà digitale</span>.</h1>
-                    <p>Dalle prospettive uniche dei droni alla precisione tangibile della stampa 3D. Esplora il mio portfolio e scopri come posso aiutarti nel tuo prossimo progetto.</p>
-                    
-                    <div class="cta">
-                        <a href="https://www.instagram.com/marcelturutea/" target="_blank" class="btn primary">Instagram Personale</a>
-                        <a href="https://www.vinted.it/member/144831993" target="_blank" class="btn">Vinted Shop</a>
-                   <a href="https://www.linkedin.com/in/marcel-turutea/" target="_blank" class="btn">LinkedIn</a>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <header class="hero">
+    <h1>Ciao, sono <span>Il Tuo Nome</span>.<br>Progetto, costruisco e automatizzo.</h1>
+    <p>Una breve frase che riassume chi sei, cosa sai fare e il tipo di progetti su cui ti piace lavorare.</p>
+    <a href="#progetti" class="btn">Guarda i progetti</a>
+  </header>
 
-        <h2 class="section-title">I miei Servizi</h2>
-        
-        <div class="grid">
-            <div class="card">
-                <div style="font-size: 32px; margin-bottom: 10px;">🚁</div>
-                <span class="badge">Professional</span>
-                <h3>Riprese con Drone</h3>
-                <p>Servizi fotografici e video aerei in 4K per eventi, edilizia e contenuti social. Qualità e sicurezza garantite.</p>
-                <br>
-                <a href="droni.html" class="btn" style="display: block; text-align: center;">Scopri il servizio</a>
-            </div>
+  <section id="chi-sono">
+    <h2>Chi sono</h2>
+    <p style="color: var(--muted); max-width: 720px;">
+      Scrivi qui una presentazione sintetica: il tuo background, come affronti i problemi tecnici o creativi e quali strumenti usi ogni giorno.
+    </p>
+    <div style="margin-top: 1.5rem;">
+      <span class="tag">Competenza 1</span>
+      <span class="tag">Competenza 2</span>
+      <span class="tag">Competenza 3</span>
+      <span class="tag">Competenza 4</span>
+    </div>
+  </section>
 
-            <div class="card">
-                <div style="font-size: 32px; margin-bottom: 10px;">🛠️</div>
-                <span class="badge">Creativity</span>
-                <h3>Stampa 3D & Design</h3>
-                <p>Progettazione e realizzazione di modelli unici. Guarda i miei timelapse e sfoglia la libreria delle stampe completate.</p>
-                <br>
-                <a href="stampa3d.html" class="btn" style="display: block; text-align: center;">Esplora la libreria</a>
-            </div>
-        </div>
+  <section id="progetti">
+    <h2>Progetti selezionati</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Titolo Progetto 1</h3>
+        <p>Breve descrizione dell'obiettivo, della soluzione tecnica adottata e del risultato ottenuto.</p>
+        <span class="tag">Strumento A</span>
+        <span class="tag">Strumento B</span>
+      </div>
+      <div class="card">
+        <h3>Titolo Progetto 2</h3>
+        <p>Breve descrizione dell'obiettivo, della soluzione tecnica adottata e del risultato ottenuto.</p>
+        <span class="tag">Strumento C</span>
+        <span class="tag">Strumento D</span>
+      </div>
+      <div class="card">
+        <h3>Titolo Progetto 3</h3>
+        <p>Breve descrizione dell'obiettivo, della soluzione tecnica adottata e del risultato ottenuto.</p>
+        <span class="tag">Strumento E</span>
+      </div>
+    </div>
+  </section>
 
-        <div class="card" style="grid-column: span 12; background: linear-gradient(135deg, rgba(182,107,255,0.1), rgba(58,214,255,0.1)); border: 1px solid var(--acc1);">
-            <div style="text-align: center; padding: 20px;">
-                <h3>Vuoi una stampa personalizzata?</h3>
-                <p>Segui la mia pagina dedicata e scrivimi in DM per preventivi o richieste speciali.</p>
-                <br>
-                <a href="https://www.instagram.com/homeverse3d/" target="_blank" class="btn primary">@Homeverse3D</a>
-            </div>
-        </div>
-
-        <footer class="footer">
-            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
-                <span>© 2024 • Progettato con passione</span>
-                <div class="menu" style="gap: 20px;">
-                    <a href="mailto:tua-email@esempio.it" style="font-size: 14px;">Contattami</a>
-                </div>
-            </div>
-        </footer>
-
-    </main>
+  <footer id="contatti">
+    <p style="margin-bottom: 0.75rem; color: var(--text); font-size: 1.1rem;">Vuoi collaborare o saperne di più?</p>
+    <p>Scrivimi a <a href="mailto:tua@email.it">tua@email.it</a> · <a href="#">LinkedIn</a> · <a href="#">GitHub</a></p>
+  </footer>
 
 </body>
 </html>
