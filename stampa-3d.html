@@ -3,54 +3,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Stampa 3D — Homeverse 3D</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Stampa 3D — Marcel Turutea</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
+  <div class="bg-grid"></div>
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+
   <nav>
-    <a href="index.html" class="brand">[Il Tuo Nome]</a>
+    <a href="index.html" class="brand">MARCEL<span>.</span></a>
     <div class="links">
       <a href="index.html">Chi sono</a>
       <a href="volontariato.html">Volontariato</a>
       <a href="stampa-3d.html" class="active">Stampa 3D</a>
-      <a href="drone-video.html">Drone &amp; Video</a>
-      <a href="contatti.html">Social &amp; Contatti</a>
+      <a href="droni.html">Drone &amp; Video</a>
+      <a href="contattami.html">Social &amp; Contatti</a>
     </div>
   </nav>
 
   <main>
-    <h1>Stampa <span>3D</span></h1>
-    <p class="lead">
-      Dalla modellazione CAD al pezzo finito: componenti tecnici su misura, prototipi funzionali e modelli multicolore.
+    <div class="status-pill"><span class="dot"></span> CAD &amp; Additive Manufacturing</div>
+    <h1>Laboratorio <span class="gradient-text">Stampa 3D</span>.</h1>
+    <p class="bio">
+      Dall'idea al modello 3D su SolidWorks fino al pezzo fisico stampato: realizzo componenti meccanici su misura, accessori funzionali e modelli multicolore ad alta precisione.
     </p>
 
-    <div class="grid">
-      <div class="card">
+    <div class="bento-grid">
+      <div class="bento-card">
+        <div class="media-box">
+          <!-- Inserisci foto: <img src="assets/img/stampa-multicolore.jpg" alt="Stampa multicolore"> -->
+          <span>[Foto Modelli Multicolore]</span>
+        </div>
         <h3>Modelli Multicolore &amp; Display</h3>
-        <p>Stampe dettagliate fino a 4 colori con gestione ottimizzata dei cambi filamento e finiture curate.</p>
-        <span class="tag">PLA / PETG</span>
-        <span class="tag">AMS Multicolore</span>
+        <p>Stampe dettagliate fino a 4 colori con gestione ottimizzata dei cambi filamento, finiture curate e ugelli ad alta precisione.</p>
+        <div class="tags">
+          <span class="tag">PLA / PETG</span>
+          <span class="tag">AMS 4 Colori</span>
+          <span class="tag">Nozzle 0.2 / 0.4</span>
+        </div>
       </div>
 
-      <div class="card">
-        <h3>Componenti Funzionali</h3>
-        <p>Raccordi, supporti, accessori e parti meccaniche progettate su misura in SolidWorks per risolvere problemi pratici.</p>
-        <span class="tag">SolidWorks</span>
-        <span class="tag">PETG-CF / ABS</span>
+      <div class="bento-card">
+        <div class="media-box">
+          <!-- Inserisci foto: <img src="assets/img/pezzi-funzionali.jpg" alt="Componenti funzionali"> -->
+          <span>[Foto Componenti Tecnici]</span>
+        </div>
+        <h3>Pezzi Funzionali &amp; Ricambi</h3>
+        <p>Raccordi, supporti custom, carter e componenti meccanici progettati da zero in CAD e stampati in materiali tecnici resistenti.</p>
+        <div class="tags">
+          <span class="tag">SolidWorks</span>
+          <span class="tag">PETG-CF / ABS</span>
+          <span class="tag">Prototipazione</span>
+        </div>
       </div>
 
-      <div class="card">
-        <h3>Il mio laboratorio</h3>
-        <p>Bambu Lab A1 con AMS Lite, ugelli dedicati da 0.2 a 0.8 mm, essiccatore filamenti e camera chiusa per materiali tecnici.</p>
-        <span class="tag">Setup</span>
-        <span class="tag">Prototipazione</span>
+      <div class="bento-card">
+        <div class="media-box">
+          <!-- Inserisci foto: <img src="assets/img/setup-3d.jpg" alt="Setup Stampa 3D"> -->
+          <span>[Foto Postazione Bambu Lab]</span>
+        </div>
+        <h3>Setup &amp; Richieste Custom</h3>
+        <p>Postazione attrezzata con Bambu Lab A1 + AMS Lite, camera chiusa ed essiccatore filamenti. Hai un'idea da stampare? Scrivimi!</p>
+        <div class="tags">
+          <span class="tag">Bambu Lab A1</span>
+          <span class="tag">Su Commissione</span>
+        </div>
       </div>
+    </div>
+
+    <div style="margin-top: 2.5rem;">
+      <a href="contattami.html" class="btn">Richiedi una stampa o visita i miei shop →</a>
     </div>
   </main>
 
   <footer>
-    © 2026 Marcel · <a href="index.html" style="color: var(--accent); text-decoration: none;">Torna alla Home</a>
+    © 2026 Marcel Turutea · <a href="index.html">Torna alla Home</a>
   </footer>
 
 </body>
