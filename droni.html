@@ -25,53 +25,108 @@
   </nav>
 
   <main>
-    <div class="status-pill"><span class="dot"></span> 4K Aerial &amp; DaVinci Resolve</div>
-    <h1>Drone &amp; <span class="gradient-text">Video Editing</span>.</h1>
+    <div class="status-pill">
+      <span class="dot"></span> 4K Aerial Videography · DaVinci Resolve
+    </div>
+
+    <h1>Riprese <span class="gradient-text">Drone &amp; Video</span>.</h1>
     <p class="bio">
-      Catturare punti di vista dall'alto e trasformare clip grezze in montaggi ritmati: dalle riprese paesaggistiche ai raduni auto, fino ai reel verticali per i social.
+      Guardare il mondo da un'altra prospettiva e dare ritmo alle immagini in post-produzione. Dalle riprese aeree cinematiche in 4K fino ai montaggi multi-camera per raduni auto ed eventi, curando ogni fase: pianificazione del volo, ripresa, taglio a tempo di musica e color grading.
     </p>
+
+    <!-- 1. VIDEO SHOWREEL PRINCIPALE (16:9) -->
+    <div class="video-featured">
+      <!-- OPZIONE A (Consigliata): Carica un video su YouTube e incolla qui l'URL embed:
+      <iframe src="https://www.youtube.com/embed/CODICE_VIDEO?rel=0" title="Showreel Drone Marcel" allowfullscreen></iframe>
+      -->
+
+      <!-- OPZIONE B: Video locale MP4 leggero caricato in assets/img/showreel.mp4:
+      <video src="assets/img/showreel.mp4" autoplay muted loop playsinline controls></video>
+      -->
+
+      <div class="video-placeholder">
+        <div class="play-badge">▶</div>
+        <strong style="color: var(--text); font-size: 1.1rem;">Showreel 4K — Riprese Aeree &amp; Montaggi</strong>
+        <span>Qui puoi incorporare il tuo video principale da YouTube o una clip MP4 in loop.</span>
+      </div>
+    </div>
+
+    <!-- 2. REELS VERTICALI & CAR MEETS (9:16) -->
+    <h2 class="section-title">Reels &amp; <span class="gradient-text">Short Edit</span></h2>
+    <p class="section-desc">Montaggi dinamici 9:16 tra raduni JDM, riprese aeree ravvicinate e passaggi multi-camera.</p>
+
+    <div class="reels-grid">
+      <div class="reel-card">
+        <div class="reel-frame">
+          <!-- Puoi mettere un <video src="assets/img/reel1.mp4" autoplay muted loop playsinline></video> -->
+          <span style="font-size: 1.6rem; margin-bottom: 0.5rem;">🏎️</span>
+          <span>[Reel 1: Raduno Auto / JDM]</span>
+        </div>
+        <h3>Car Meet &amp; Night Vibes</h3>
+        <p>Riprese a terra + drone sincronizzate a ritmo Phonk, tagli rapidi e color grading.</p>
+      </div>
+
+      <div class="reel-card">
+        <div class="reel-frame">
+          <!-- Puoi mettere un <video src="assets/img/reel2.mp4" autoplay muted loop playsinline></video> -->
+          <span style="font-size: 1.6rem; margin-bottom: 0.5rem;">🏔️</span>
+          <span>[Reel 2: Volo Paesaggistico]</span>
+        </div>
+        <h3>Inquadrature dall'Alto</h3>
+        <p>Movimenti fluidi, reveal panoramici e hyperlapse in 4K 30fps.</p>
+      </div>
+
+      <div class="reel-card">
+        <div class="reel-frame">
+          <!-- Puoi mettere un <video src="assets/img/reel3.mp4" autoplay muted loop playsinline></video> -->
+          <span style="font-size: 1.6rem; margin-bottom: 0.5rem;">🎬</span>
+          <span>[Reel 3: Eventi &amp; Behind the Scenes]</span>
+        </div>
+        <h3>Multi-Camera Edit</h3>
+        <p>Unione di clip da drone, fotocamera e smartphone in un unico racconto verticale.</p>
+      </div>
+    </div>
+
+    <!-- 3. ATTREZZATURA & WORKFLOW -->
+    <h2 class="section-title">Setup &amp; <span class="gradient-text">Workflow</span></h2>
+    <p class="section-desc">Gli strumenti e il metodo dietro ogni ripresa e montaggio.</p>
 
     <div class="bento-grid">
       <div class="bento-card">
-        <div class="media-box">
-          <!-- Inserisci foto: <img src="assets/img/drone-paesaggi.jpg" alt="Riprese aeree"> -->
-          <span>[Scatto Aereo 4K]</span>
-        </div>
-        <h3>Riprese Aeree in 4K</h3>
-        <p>Voli con DJI Mavic 2 Pro nel rispetto delle zone D-Flight, inquadrature cinematiche, hyperlapse e riprese dinamiche in movimento.</p>
+        <span class="card-icon">🚁</span>
+        <h3>DJI Mavic 2 Pro</h3>
+        <p>Sensore Hasselblad da 1 pollice per riprese nitide in 4K 30fps, ottima resa anche con poca luce e profili colore flessibili.</p>
         <div class="tags">
-          <span class="tag">DJI Mavic 2 Pro</span>
           <span class="tag">4K 30fps</span>
+          <span class="tag">Sensore 1"</span>
+          <span class="tag">DJI GO 4 / Litchi</span>
+        </div>
+      </div>
+
+      <div class="bento-card">
+        <span class="card-icon">🗺️</span>
+        <h3>Volo Sicuro &amp; Pianificazione</h3>
+        <p>Verifica preventiva delle zone operative tramite D-Flight, studio delle traiettorie e rispetto delle normative di volo.</p>
+        <div class="tags">
           <span class="tag">D-Flight</span>
+          <span class="tag">Volo Responsabile</span>
         </div>
       </div>
 
       <div class="bento-card">
-        <div class="media-box">
-          <!-- Inserisci foto: <img src="assets/img/raduni-jdm.jpg" alt="Video raduni auto"> -->
-          <span>[Frame Raduno / Auto]</span>
-        </div>
-        <h3>Car Meets &amp; Reel Social</h3>
-        <p>Video edit per raduni ed eventi automotive combinando riprese drone, camera a terra e smartphone in formato verticale 9:16.</p>
+        <span class="card-icon">🎞️</span>
+        <h3>DaVinci Resolve</h3>
+        <p>Montaggio multi-cam, speed ramp, stabilizzazione, color correction/grading e sound design per esportazioni ottimizzate web e social.</p>
         <div class="tags">
-          <span class="tag">Automotive</span>
-          <span class="tag">Reels 9:16</span>
-          <span class="tag">Multi-Cam</span>
-        </div>
-      </div>
-
-      <div class="bento-card">
-        <div class="media-box">
-          <!-- Inserisci foto: <img src="assets/img/davinci-timeline.jpg" alt="Montaggio DaVinci"> -->
-          <span>[Timeline DaVinci Resolve]</span>
-        </div>
-        <h3>Post-Produzione &amp; Color</h3>
-        <p>Taglio a ritmo musicale, sincronizzazione multi-camera, color grading e sound design in DaVinci Resolve.</p>
-        <div class="tags">
-          <span class="tag">DaVinci Resolve</span>
           <span class="tag">Color Grading</span>
+          <span class="tag">Speed Ramp</span>
+          <span class="tag">9:16 &amp; 16:9</span>
         </div>
       </div>
+    </div>
+
+    <div style="margin-top: 2.5rem;">
+      <a href="contattami.html" class="btn">Vuoi realizzare un video o una ripresa? Scrivimi →</a>
     </div>
   </main>
 
